@@ -1,7 +1,8 @@
 
 <p align="center">
-  <img src="./Stockholm%20Sunset%20Pixel%20Waterfront%20Panorama.webp" width="100%" alt="Stockholm skyline at sunset" />
+  <img src="https://raw.githubusercontent.com/OmarQasoma/OmarQasoma/main/Stockholm%20Sunset%20Pixel%20Waterfront%20Panorama.webp" width="100%" alt="Stockholm skyline at sunset" />
 </p>
+
 
 <h1 align="center">Omar Qasoma</h1>
 
